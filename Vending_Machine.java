@@ -88,6 +88,8 @@ public class Vending_Machine {
             }
         } while (userLogin != 3); // selama user tidak memilih opsi ke-3 (keluar)
 // 5 != 3
+
+System.out.println("==========================");
     }
 
     //Method untuk pembeli() ==============
